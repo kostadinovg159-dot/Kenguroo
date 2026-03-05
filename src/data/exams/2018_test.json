@@ -1,0 +1,29 @@
+{
+  "id": "2018",
+  "year": 2018,
+  "subject": "math",
+  "grade": 1,
+  "duration": 90,
+  "title": "Математическо кенгуру 2018",
+  "questions": [
+    {
+      "id": "2018-Q1",
+      "number": 1,
+      "points": 3,
+      "text": "Кое е следващото число в редичката: 1, 2, 3, 4, 5, 1, 2, 3, 4, 5, 1, 2, ... ?",
+      "image": false,
+      "image_description": null,
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "correct": "C",
+      "topic": "Patterns & Sequences",
+      "difficulty": 1,
+      "solution": "Редичката се повтаря на всеки 5. Позиция 13: остатък 3."
+    }
+  ]
+}
